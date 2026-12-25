@@ -1,11 +1,12 @@
-# Append-Only Withdrawal Notice: `PUB-2026-0001` (`2026-12-14T06:41:18Z`)
+# Append-Only Withdrawal Notice: `PUB-2026-0001` (written `2026-12-14T06:41:18Z`, extended `2026-12-25T03:55:38Z`)
 
 - **Repository:** `hapax-systems/hapax-research-ledger`
 - **Governed Correction Row:** `pub-2026-0001-notice-and-ledger-readme-line-52-correction-clear-the-last-two-v-27-defects-20261214`
 - **Preimage Commit:** `fbef61945b7acb0c14a4635243e80e89b7a28feb` (`2026-11-06T02:27:28Z`)
 - **Nonconformance Detection Timestamp:** `2026-11-08T23:15:25Z` (`20261108T231525Z` determination record: launch pull request `#14`, which published this record, was merged with the gate receipt at `hold`; the first formal determination naming `PUB-2026-0001` itself is the `2026-11-11T07:00:00Z` launch-hold determination, `EVIDENCE-LAUNCH-HOLD-20261111T0700Z`)
-- **Correction Timestamp:** `2026-12-14T06:41:18Z`
-- **Correction Latency:** `35 d 07 h 25 m 53 s` (`847.43 h`) from the `2026-11-08T23:15:25Z` nonconformance detection (`38 d 04 h 13 m 50 s` / `916.23 h` from the `2026-11-06T02:27:28Z` commit `fbef61945b7acb0c14a4635243e80e89b7a28feb`)
+- **Notice Written:** `2026-12-14T06:41:18Z`
+- **Correction Timestamp:** `2026-12-25T03:55:38Z` — the withdrawal sections on the paper and the front page are added at this commit; the notice is public from the merge of pull request `#21`
+- **Correction Latency:** `46 d 04 h 40 m 13 s` (`1108.67 h`) from the `2026-11-08T23:15:25Z` nonconformance detection (`49 d 01 h 28 m 10 s` / `1177.47 h` from the `2026-11-06T02:27:28Z` commit `fbef61945b7acb0c14a4635243e80e89b7a28feb`), counted to the correction commit at `2026-12-25T03:55:38Z`
 
 ---
 
