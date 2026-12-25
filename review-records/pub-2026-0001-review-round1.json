@@ -18,7 +18,7 @@
         "Governance clause deviation: the verbatim two-sentence hrl-han release record check is altered and expanded across several sentences rather than reproduced verbatim. The correction-intake paragraph adds claims about automated RFC 3834 replies pending deployment. The mandatory legal-entity filing line is reformatted: 'Legal entity (as filed): Hapax Research LLC, organized in Wyoming on 2026-05-10, filing ID 2026-001973400' may not match the required verbatim string.",
         "Scope-honesty gap: the 'What this does NOT establish' box is dense, mixes statistics with disclaimers, and omits key limits: no randomization of Study 1 assignment, a single-organization system, lane-assignment confounding by task, and vendor-model reviewer self-preference."
       ],
-      "hygiene_audit_summary": "A16 attribution, the provisional state, licenses, the no-copyright line, and the process-not-truth disclaimer are present. The release-record check and legal-entity lines are paraphrased or reformatted rather than verbatim. The correction intake contains the required commitment sentences but adds extra claims. No personal names, /home/ paths or internal IPs were found. Heavy unexpanded jargon remains.",
+      "hygiene_audit_summary": "A16 attribution, the provisional state, licenses, the no-copyright line, and the process-not-truth disclaimer are present. The release-record check and legal-entity lines are paraphrased or reformatted rather than verbatim. The correction intake contains the required commitment sentences but adds extra claims. No personal names, home directory paths or internal IPs were found. Heavy unexpanded jargon remains.",
       "input_tokens": 10591,
       "latency_ms": 26267.9,
       "major_findings": [
@@ -30,7 +30,7 @@
       ],
       "minor_notes": [
         "The abstract-level L0 paragraph is very dense, with too many numbers.",
-        "Zero (c) claim is present. No personal names or /home/ paths found.",
+        "Zero (c) claim is present. No personal names or home directory paths found.",
         "Wilson upper bound 0.40% for 0/960 is correct (3.84/964=0.40%).",
         "The 79.32% figure (4.68/5.90) is correct arithmetic.",
         "The GitHub org URL is public, which is acceptable."
@@ -64,7 +64,7 @@
     },
     {
       "critical_findings": [],
-      "hygiene_audit_summary": "All mandatory governance elements present and verbatim: '\u25c7 provisional' release state; full A16 quartet (Hapax Research Lab, hrl-han, e-FORM, CC BY 4.0 / CC0 1.0, zero copyright claim with 88 FR 16190); Wyoming legal-entity line with filing ID 2026-001973400; honest correction intake including the exact sentences 'The network commits to receipt, retention and published correction. It promises no response time.'; and the two-sentence hrl-han outside release record check plus the process-not-truth disclaimer ('This label records how the text was made; it does not certify that the text is true...'). 'What this does NOT establish' is prominent, comprehensive (observational-not-RCT, n = 116 pre-cohort, ROR vs CMH distinction, CDE vs TE, MDE floor, vendor exclusion), and non-defensive; examined authors/vendors are described neutrally; zero anthropomorphic intent is attributed to any model. OPSEC scan clean: no personal human names, no /home/ paths, no hostnames/IPs, no hapax-council private URLs, no [commercial-cta-path] CTAs; only public GitHub ledger URLs and the canonical hrl-han@hapaxresearch.com correction contact appear.",
+      "hygiene_audit_summary": "All mandatory governance elements present and verbatim: '\u25c7 provisional' release state; full A16 quartet (Hapax Research Lab, hrl-han, e-FORM, CC BY 4.0 / CC0 1.0, zero copyright claim with 88 FR 16190); Wyoming legal-entity line with filing ID 2026-001973400; honest correction intake including the exact sentences 'The network commits to receipt, retention and published correction. It promises no response time.'; and the two-sentence hrl-han outside release record check plus the process-not-truth disclaimer ('This label records how the text was made; it does not certify that the text is true...'). 'What this does NOT establish' is prominent, comprehensive (observational-not-RCT, n = 116 pre-cohort, ROR vs CMH distinction, CDE vs TE, MDE floor, vendor exclusion), and non-defensive; examined authors/vendors are described neutrally; zero anthropomorphic intent is attributed to any model. OPSEC scan clean: no personal human names, no home directory paths, no hostnames/IPs, no hapax-council private URLs, no [commercial-cta-path] CTAs; only public GitHub ledger URLs and the canonical hrl-han@hapaxresearch.com correction contact appear.",
       "input_tokens": 7330,
       "latency_ms": 28933.24,
       "major_findings": [],

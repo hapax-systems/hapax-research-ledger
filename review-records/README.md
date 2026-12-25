@@ -57,4 +57,5 @@ All five final manuscripts were evaluated through `PublicationHardeningGate` (`6
 
 - `gate-receipt-68f1a4ce9.json` — Armed `PublicationHardeningGate` receipt over exact final manuscript `SHA-256` digests.
 - `p6-hostile-review-summary-round1.json` & `*-review-round1.json` — Complete Round-1 `P6` + adversarial seat transcripts (`27` calls).
+  - **[Edited `2026-12-25`]** In the five `*-review-round1.json` files, we replaced 13 literal home directory prefixes with plain language across 11 reviewer responses. No verdict, count or finding changed. Each `response_sha256` still identifies the original response. We updated only the five corresponding file hashes in `SHA256SUMS.txt`. Commit `fbef61945b7acb0c14a4635243e80e89b7a28feb` preserves the original files and their launch checksums.
 - `p6-hostile-review-summary-round2.json` & `*-review-round2.json` — Complete Round-2 `P6` + adversarial seat transcripts (`27` calls, `0` critical / `0` major).
